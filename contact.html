@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+  <section id="contact" style="margin-top:18px">
+        <h2>Contactez-nous</h2>
+        <div class="contact-grid">
+          <div class="card">
+            <h3>Informations</h3>
+            <p class="muted">Adresse: Douala, Cameroun<br/>Email: contact@LabelManagement.cm<br/>Téléphone: +237 699 939 063</p>
+            <div style="margin-top:14px">
+              <strong>Horaires</strong>
+              <p class="muted small">Lun - Ven : 8h - 18h • Support 24/7 avec contrat <br><br> Sam : 9h - 14h</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <form id="contactForm" novalidate>
+              <input type="text" id="name" placeholder="Votre nom" required />
+              <input type="email" id="email" placeholder="Email" required />
+              <input type="tel" id="phone" placeholder="Téléphone" />
+              <select id="service">
+                <option value="">Sélectionner le service</option>
+                <option value="logiciels">Vente de logiciels</option>
+                <option value="materiel">Vente matériel</option>
+                <option value="installation">Installation</option>
+                <option value="maintenance">Maintenance</option>
+              </select>
+              <textarea id="message" rows="4" placeholder="Votre message"></textarea>
+              <div style="display:flex;gap:10px;align-items:center">
+                <button type="submit">Envoyer</button>
+                <div id="status" class="muted small"> </div>
+              </div>
+            </form>
+          </div>
+        </div>
+    </section>
+    <footer class="text-center small muted-2">
+        <div>© <strong>LabelManagement</strong> — Tous droits réservés • Conception : équipe interne</div>
+    </footer>
+    <!-- WhatsApp floating button -->
+  <a id="whatsAppFloat" class="whatsapp" href="https://wa.me/237694673770" target="_blank" aria-label="Contact WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden>
+      <path fill="white" d="M20.52 3.48A11.9 11.9 0 0012 0C5.373 0 .01 5.373.01 12.001c0 2.116.55 4.182 1.595 6.006L0 24l6.257-1.624A11.961 11.961 0 0012 24c6.627 0 12-5.373 12-12 0-3.198-1.246-6.198-3.48-8.52z"/>
+      <path fill="#25D366" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.966-.273-.099-.472-.149-.672.15-.198.297-.768.966-.94 1.165-.173.198-.347.223-.644.075-.297-.149-1.255-.462-2.39-1.475-.884-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.447-.52.149-.173.198-.298.298-.497.099-.198.05-.372-.025-.521-.075-.149-.672-1.611-.92-2.207-.242-.579-.487-.5-.672-.51l-.57-.01c-.198 0-.52.074-.793.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.077 4.487 2.982 1.29 2.982.861 3.517.807.535-.05 1.758-.72 2.006-1.414.248-.697.248-1.296.173-1.414-.074-.118-.272-.198-.57-.347z"/>
+    </svg>
+  </a>
+      
+</body>
+</html>

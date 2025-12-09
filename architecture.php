@@ -1,0 +1,9 @@
+/assets
+    /css/style.css
+    /img/
+    /js/script.js
+/index.php
+/services.php
+/produits.php
+/about.php
+/contact.php
